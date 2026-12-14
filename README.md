@@ -29,10 +29,10 @@ Built as a school project about low-level programming and how the CPU, memory, a
 2. Clone the repository:
    git clone https://github.com/orenk2/snake-pong-game-in-asmx86-task.git
 3. Mount the project folder in DOSBox, then assemble and link:
-   cycles = max
-   tasm snake3.asm
-   tlink snake3.obj
-   snake3.exe
+ - cycles = max
+ - tasm /zi snake3.asm
+ - tlink /v snake3.obj
+ - snake3.exe
 5. Do the same for `pong.asm`.
 
 ## Controls
